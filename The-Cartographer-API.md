@@ -63,4 +63,4 @@ public class TeamCursorSelector implements CursorSelector {
 	}
 }
 ```
-Cursor selectors should not contain any heavy code, nor should you add to many shaders otherwise the client could crash.
+Cursor selectors should not contain any heavy code, nor should you add to many cursors otherwise the client could crash.
