@@ -1,5 +1,10 @@
 # Developer Integration
 Cartographer comes with a huge API that allows developers to add their own addons easily!
+You can manipulate the map in a variety of ways, namely:
+* Adding cursors( relative to the map or a location )
+* Adding text on the map with custom font if desired
+* Shading certain parts of the map for things like land claiming
+* Drawing pixels independently of the player's location or zoom
 
 ## Modules
 What you'll want to do first is creating a Module. Here's what a blank module looks like.
