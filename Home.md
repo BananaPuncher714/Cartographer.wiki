@@ -7,3 +7,18 @@ The wiki is being worked on...
 
 ## Are there any javadocs?
 You can find the javadocs [here](https://bananapuncher714.github.io/Cartographer/)
+
+## What plugins/vanilla features is integrated into Cartographer?
+### Plugins:
+* MVdWPlaceholderAPI
+* PlaceholderAPI
+* Factions
+* Kingdoms+
+* Towny
+* WorldGuard
+* Citizens
+* Quests
+* WorldBorder
+* GangsPlus
+* GriefPrevention
+* MythicMobs
