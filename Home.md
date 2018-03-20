@@ -22,3 +22,6 @@ You can find the javadocs [here](https://bananapuncher714.github.io/Cartographer
 * GangsPlus
 * GriefPrevention
 * MythicMobs
+### Vanilla stuff:
+* Worldborder
+* Entities
