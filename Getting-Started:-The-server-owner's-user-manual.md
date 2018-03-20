@@ -59,7 +59,7 @@ map:
         - "FOUR"			
         - "EIGHT"			
         - "SIXTEEN"			# Equal to vanilla zoom of "FARTHEST"
-    player-load-radius: 1056		# How far should the player be able to see from their current location? Useful for exploration mode
+    player-load-radius: 1056		# How far out around the player the map should load
     square-load: false			# Should they discover the area around them as a square?
     
 cursor:
@@ -75,30 +75,30 @@ shading:
     show-highest: true			# Show the highest blocks if the area on the map are not exposed
 
 misc:
-    show-player: true			
-    force-overlay: false		
-    discover-range: 1448		
-    static-colors: false		
+    show-player: true			# Whether or not to show the player's icon
+    force-overlay: false		# Whether or not to restrict their ability to change their current overlay
+    discover-range: 1448		# The discover range for each player. They can only see chunks they have found
+    static-colors: false		# Whether or not the map colors remain static when zoomed out
 
 module:
-    waypoints: true			
-    radar: true				
-    display: true			
-    kingdoms: true			
-    factionsuuid: true			
-    towny: true				
-    worldguard: true			
-    citizens: true			
-    quests: true			
-    worldborder: false			
-    playerheads: true			
-    cursor: true			
-    beacon: true			
-    markers: true			
-    griefprevention: true		
-    shaders: true			
-    mythicmobs: false			
+    waypoints: true			# Easy to use waypoints with high quality GUI
+    radar: true				# Simple radar for monsters, players, and animals
+    display: true			# Module to display text on the map, including support for custom fonts, colors, and placeholders
+    kingdoms: true			# Kingdoms+ integration
+    factionsuuid: true			# FactionsUUID integration
+    towny: true				# Partial Towny integration
+    worldguard: true			# Partial WG integration
+    citizens: true			# Citizens integration, features GUI management per NPC
+    quests: true			# Quests integration, highlight objectives and tasks
+    worldborder: false			# Vanilla worldborder integration, use only if you really want to.
+    playerheads: true			# Allows players to view their heads on the map.
+    cursor: true			# View static cursors on the map
+    beacon: true			# Dynamic pulsing beacons for cool things like drop crates and loot spawns
+    markers: true			# Easy way to manage cursors with commands
+    griefprevention: true		# GriefPrevention integration
+    shaders: true			# Easy way to manage territory shading with commands
+    mythicmobs: false			# Mythic mobs integration, use at your own risk!
 
-presets:				
-- 1.11.2.yml				
+presets:				# This is a list of presets that you want to use. They are also stackable
+- 1.11.2.yml				# This is the default preset. The presets get applied from top to bottom.
 ```
