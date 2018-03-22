@@ -25,3 +25,6 @@ You can find the javadocs [here](https://bananapuncher714.github.io/Cartographer
 ### Vanilla stuff:
 * Worldborder
 * Entities
+### Extra addons:
+* Beacons
+* Waypoints
