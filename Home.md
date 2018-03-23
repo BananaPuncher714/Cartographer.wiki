@@ -28,3 +28,5 @@ You can find the javadocs [here](https://bananapuncher714.github.io/Cartographer
 ### Extra addons:
 * Beacons
 * Waypoints
+* Per-player locale
+* Fonts
