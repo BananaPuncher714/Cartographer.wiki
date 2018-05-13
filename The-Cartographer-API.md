@@ -12,7 +12,7 @@ What you'll want to do first is creating a Module. Here's what a blank module lo
 public class DemoModule extends Module {
 
 	@Override
-	public void load( BorderedMap map, File dataFolder ) {
+	public void load( Minimap, File dataFolder ) {
 
 	}
 
@@ -25,7 +25,7 @@ public class DemoModule extends Module {
 You can register it easily with any map through the MapManager.
 ```Java
 Module module;
-for ( BorderedMap map : MapManager.getInstance().getBorderedMaps() ) {
+for ( Minimap : MapManager.getInstance().getBorderedMaps() ) {
 	map.loadModule( "module id", module );
         // Register MapShader
         map.registerShader( null ); // Place your map shader here
