@@ -6,7 +6,7 @@ Cartographer has one main config located at `/plugins/Cartographer/config.yml` w
 ```YAML
 # Cartographer config	
 config-version: 1.0	
-map-load-speed: 5	# The amount of chunks per tick which are processed. Lowering this may increase CPU usage
+map-load-speed: 5	# The amount of chunks per tick which are processed. Lowering this will decrease CPU usage
 selector-delay: 0	# The time in milliseconds between refreshing map selectors
 debug: false		# Debug for the dev
 map-bug: false		# Enable this if you use 1.10 or below, as there is a bug where dying or changing worlds will freeze your map
